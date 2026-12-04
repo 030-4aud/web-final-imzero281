@@ -8,3 +8,18 @@
   border-radius: 10px;
   background: var(--surface);
 }
+
+.weather-card {
+  padding: 16px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.weather-region {
+  margin: 0;
+}
+.weather-now {
+  margin: 4px 0 12px;
+  font-size: 48px;
+  font-weight: bold;
+}

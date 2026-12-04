@@ -1,20 +1,32 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>페이지 이름</title>
+  <title>옷씨</title>
   <link rel="stylesheet" href="../../common.css">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <!-- 공용 헤더: common.js가 채웁니다(받는 사람의 사이트에서는 그 사람의 서비스 이름과 메뉴) -->
   <header id="site-header"></header>
 
   <main>
-    <h1>페이지 이름</h1>
+    <h1>옷씨</h1>
     <!-- 입력이 필요하면 여기에 둡니다(예: <input id="q" type="search">). 이벤트는 app.js에서 addEventListener로 -->
-
+    <label for="region">지역</label>
+    <select id="region">
+      <option value="seoul">서울</option>
+      <option value="incheon">인천</option>
+      <option value="daejeon">대전</option>
+      <option value="daegu">대구</option>
+      <option value="busan">부산</option>
+      <option value="gwangju">광주</option>
+      <option value="ulsan">울산</option>
+      <option value="jeju">제주</option>
+    </select>
     <!-- 결과 칸: app.js가 API 결과를 넣습니다(상태 문구는 setState가 이 바로 위에 넣음) -->
     <section id="result" class="result"></section>
   </main>
@@ -30,4 +42,5 @@
   <script src="../../common.js"></script>
   <script src="app.js"></script>
 </body>
+
 </html>

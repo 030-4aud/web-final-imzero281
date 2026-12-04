@@ -1,3 +1,3 @@
 const KEYS = {
-  DATA_GO_KR_KEY: "",
+  DATA_GO_KR_KEY: "5dd32065927d5bef6d7ec666565d041e7e64c6d96f9df506656088ba71aea995",
 };
