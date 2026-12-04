@@ -134,7 +134,7 @@ loadPlusOne();
 ```js
 // keys.js : 이 플러스원 페이지가 쓰는 키(만든 사람의 키, 저장소에 함께 올라가 공개됨. 무료 교육용 키만)
 const KEYS = {
-  DATA_GO_KR_KEY: "",
+  DATA_GO_KR_KEY: "5dd32065927d5bef6d7ec666565d041e7e64c6d96f9df506656088ba71aea995",
 };
 ```
 
