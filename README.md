@@ -20,7 +20,7 @@
 |---|---|---|---|---|
 | TMDB | TMDB(The Movie Database) | https://api.themoviedb.org/3/movie/now_playing?api_key=KEY&language=ko-KR&region=KR | TMDB_KEY | 보드, 상세, 박스오피스(포스터) |
 | KOBIS | 영화진흥위원회 | https://www.kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json?key=KEY&targetDt=YYYYMMDD | KOBIS_KEY | 박스오피스 |
-| (플러스원 API) | 공공데이터포털 | https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=KEY&base_date=YYYYMMDD&base_time=HHMM&nx=60&ny=127&numOfRows=1000&dataType=JSON | DATA_GO_KR_KEY | 플러스원 |
+| 기상청 | 공공데이터포털 | https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=KEY&base_date=YYYYMMDD&base_time=HHMM&nx=60&ny=127&numOfRows=1000&dataType=JSON | DATA_GO_KR_KEY | 플러스원 |
 
 ## 기능 확인표
 | 기능 | 상태(완성, 일부, 없음) | 시연 방법 |

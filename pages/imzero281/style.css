@@ -10,16 +10,70 @@
 }
 
 .weather-card {
+  display: flex;              
+  flex-direction: column;
+  justify-content: center; 
+  text-align: center;
   padding: 16px;
   border: 2px solid var(--line);
   border-radius: 12px;
   background: var(--surface);
 }
+
 .weather-region {
   margin: 0;
 }
+
 .weather-now {
   margin: 4px 0 12px;
   font-size: 48px;
   font-weight: bold;
+}
+
+.weather-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.weather-title {
+  margin: 0 0 8px;
+  font-weight: bold;
+}
+
+.notice {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+/* 다크모드: body에 dark 클래스가 붙으면 적용 */
+.dark {
+  background: #17171a;
+  color: #f0f0f0;
+}
+
+/* 메뉴 글자만 밝게 */
+.dark header a {
+  color: #f0f0f0 !important; /*출처: MDN !important*/ 
+}
+
+.dark .result {
+  background: #2a2a2e;
+  border-color: #555;
+  color: #f0f0f0;
+}
+.dark .weather-card {
+  background: #2a2a2e;
+  border-color: #555;
+  color: #f0f0f0;
+}
+.dark .notice {
+  border-color: #777;
+}
+
+.dark fieldset {
+  border-color: #555;
 }

@@ -16,6 +16,7 @@
   <main>
     <h1>옷씨</h1>
     <!-- 입력이 필요하면 여기에 둡니다(예: <input id="q" type="search">). 이벤트는 app.js에서 addEventListener로 -->
+    <button id="darkBtn" type="button">🌙 다크모드</button>
     <label for="region">지역</label>
     <select id="region">
       <option value="seoul">서울</option>
@@ -27,13 +28,20 @@
       <option value="ulsan">울산</option>
       <option value="jeju">제주</option>
     </select>
+    <fieldset id="bodyType">
+      <legend>체질</legend>
+      <label><input type="radio" name="body" value="cold"> 추위 많이 탐</label>
+      <label><input type="radio" name="body" value="normal" checked> 보통</label>
+      <label><input type="radio" name="body" value="hot"> 더위 많이 탐</label>
+    </fieldset>
     <!-- 결과 칸: app.js가 API 결과를 넣습니다(상태 문구는 setState가 이 바로 위에 넣음) -->
     <section id="result" class="result"></section>
+
   </main>
 
   <!-- 공용 푸터: common.js가 TMDB 고지를 채우고, 아래 출처 한 줄은 그대로 남습니다 -->
   <footer id="site-footer">
-    <p>자료 출처: API 이름(제공기관)</p>
+    <p>자료 출처: 기상청(공공데이터포털)</p>
   </footer>
 
   <!-- 공용 파일은 맨 위 폴더의 것을 ../../로 부릅니다(내 폴더에 복사하지 않음). 키는 내 폴더의 keys.js -->
