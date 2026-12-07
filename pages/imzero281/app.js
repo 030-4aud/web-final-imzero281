@@ -5,6 +5,7 @@
 
 // getRegion : 지역 코드 ⇒ 지역 이름과 기상청 격자 좌표(nx, ny) 객체
 function getRegion(code) {
+  if (code === "gyeonggi") return { name: "경기(수원)", nx: "60", ny: "121" };
   if (code === "incheon") return { name: "인천", nx: "55", ny: "124" };
   if (code === "daejeon") return { name: "대전", nx: "67", ny: "100" };
   if (code === "daegu") return { name: "대구", nx: "89", ny: "90" };
