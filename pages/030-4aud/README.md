@@ -1,11 +1,11 @@
 # 그날의 영화표
 - 한 줄 소개 : 영화를 본 사람이 포스터, 관람 날짜, 한 줄 감상을 담은 SNS 인증용 영화표를 만드는 페이지
-- 만든 사람 : 030-4aud
+- 만든 사람 : 허은서(030-4aud)
 
 ## 쓰는 API
 | API 이름 | 제공기관 | 대표 요청 주소(키 자리는 KEY) | 키 이름 | 발급처와 승인 시간 |
 |---|---|---|---|---|
-| 영화 검색 | The Movie Database (TMDB) | `https://api.themoviedb.org/3/search/movie?api_key=KEY&language=ko-KR&query=%EA%B8%B0%EC%83%9D%EC%B6%A9` | `TMDB_KEY` | TMDB 계정 설정의 API 메뉴 |
+| TMDB | The Movie Database (TMDB) | `https://api.themoviedb.org/3/search/movie?api_key=KEY&language=ko-KR&query=%EA%B8%B0%EC%83%9D%EC%B6%A9` | `TMDB_KEY` | TMDB : Sep 15, 2026, 2:40 PM |
 
 ## 가져가는 법(받는 사람이 할 일)
 1. 이 PR의 Files changed를 확인하고 리뷰 코멘트를 남긴 뒤 Merge합니다.
